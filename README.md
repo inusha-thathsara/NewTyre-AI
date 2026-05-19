@@ -1,6 +1,8 @@
-# Tyre size detection
+# NewTyre-AI
 
 Next.js app that sends a tyre sidewall image to **Gemma 4 via Ollama** on your PC and returns **only** a 9-character size (e.g. `225/55R17`). No explanations or extra text.
+
+Repository: [github.com/inusha-thathsara/NewTyre-AI](https://github.com/inusha-thathsara/NewTyre-AI)
 
 Deploy the web UI on **Vercel**; run **Ollama** on your own machine.
 

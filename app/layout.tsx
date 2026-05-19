@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Tyre Size Detection",
-  description: "Detect tyre size from a sidewall photo",
+  title: "NewTyre-AI",
+  description: "Detect tyre size from a sidewall photo with AI",
 };
 
 export default function RootLayout({
